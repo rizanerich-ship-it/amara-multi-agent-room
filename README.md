@@ -74,7 +74,7 @@ The trial requires no payment and does not renew automatically. A valid E.N.K.I.
 | --- | --- |
 | 7-day free trial | $0 — no payment, no automatic renewal |
 | Monthly | $14.99 + local tax; cancel anytime |
-| Lifetime | $199 + local tax |
+| Yearly | $149.99 + local tax; about 2 months free compared with the monthly price; cancel anytime |
 
 ## System requirements
 
