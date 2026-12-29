@@ -73,7 +73,7 @@ The trial requires no payment and does not renew automatically. A valid E.N.K.I.
 | Plan | Price |
 | --- | --- |
 | 7-day free trial | $0 — no payment, no automatic renewal |
-| Monthly | $14.99 + local tax; cancel anytime |
+| Monthly | $14.99 + local tax; auto-renews monthly, cancel anytime |
 | Yearly | $149.99 + local tax; about 2 months free compared with the monthly price; auto-renews yearly, cancel anytime |
 
 ## System requirements
@@ -81,8 +81,10 @@ The trial requires no payment and does not renew automatically. A valid E.N.K.I.
 | Platform | Requirement |
 | --- | --- |
 | Windows | Windows 10 version 1809 or later, 64-bit |
-| macOS | macOS 12 or later, Apple Silicon (M1 or later) |
-| Linux | Debian or Ubuntu, x86-64 `.deb` package |
+| macOS | macOS 12 or later, Apple Silicon and Intel |
+| Linux | x86-64: Ubuntu 22.04 / 24.04, Debian 12 · arm64: Ubuntu 24.04, Debian 13 · Fedora, Arch: AppImage |
+
+Linux arm64: we tested it only on a virtual ARM machine. ARM support is device-dependent anyway. Try it free first.
 
 The installer is self-contained; Python is not required.
 
